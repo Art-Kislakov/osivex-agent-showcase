@@ -1,0 +1,116 @@
+page,barrier_id,barrier,wcag,level,issue_type,axe_rules
+home,css-image-no-alt,"Information carried by CSS background images, with no text equivalent",1.1.1,A/AA,images,
+home,alt-not-updated,Text alternative stays the same when the image content changes,1.1.1,A/AA,images,
+home,alt-placeholder,Alt text is a file name or filler instead of a description,1.1.1,A/AA,images,
+home,decorative-no-alt-attr,Decorative image has no alt attribute at all,1.1.1,A/AA,images,image-alt
+home,decorative-nonempty-alt,"Decorative image carries alt text, so it is read aloud",1.1.1,A/AA,images,
+home,img-missing-alt,"Image, image map area or image button has no alt attribute",1.1.1,A/AA,images,image-alt input-image-alt area-alt
+home,text-lookalike-image,Text-like image (such as a styled word) has no text equivalent,1.1.1,A/AA,images,
+home,visual-only-meaning,"Meaning shown only by visual styling, not in markup or text",1.3.1,A/AA,structure,
+home,labels-not-associated,Visible labels are not tied to their form fields in code,1.3.1 4.1.2,A/AA,forms,label select-name
+home,reading-order-css,CSS positioning makes the reading order differ from the visual order,1.3.2,A/AA,structure,
+home,layout-table-linear,Layout table reads in a confusing order when linearized,1.3.2,A/AA,tables,
+home,links-color-only,Links in text differ from plain text by color alone,1.4.1,A/AA,contrast,link-in-text-block
+home,contrast-low,Text contrast is below 4.5:1,1.4.3,A/AA,contrast,color-contrast
+home,fg-bg-not-paired,Text color set without a background color (or the reverse),1.4.3,A/AA,contrast,
+home,images-of-text,Text shown as images where real text would work,1.4.5,A/AA,images,
+home,pointer-only-handlers,Functions work only with a mouse (pointer-only event handlers),2.1.1,A/AA,keyboard,
+home,focus-removed,Script moves focus away as soon as an element receives it,2.1.1 2.4.7 3.2.1,A/AA,keyboard,
+home,no-bypass,No way to skip repeated navigation blocks,2.4.1,A/AA,structure,bypass
+home,title-not-descriptive,Page title does not describe the page,2.4.2,A/AA,structure,
+home,link-context-unrelated,Link purpose depends on text that is not near the link,2.4.4,A/AA,links,
+home,image-link-null-alt,Link whose only content is an image with empty alt,2.4.4 4.1.2,A/AA,links,link-name
+home,headings-not-marked,Text that looks like headings is not marked up as headings,1.3.1 2.4.6,A/AA,structure,
+home,focus-indicator-removed,CSS outline or border styling hides the keyboard focus,2.4.7,A/AA,keyboard,
+home,lang-missing,Page language is not declared,3.1.1,A/AA,language,html-has-lang
+home,select-changes-context,Choosing an option in a dropdown changes the page without warning,3.2.2,A/AA,forms,
+home,inconsistent-identification,Controls with the same function are labelled inconsistently,3.2.4,A/AA,other,
+home,form-control-no-label,A form control has no label at all,3.3.2,A/AA,forms,label select-name
+home,markup-errors,Broken start/end tags or misused attributes,4.1.1,A/AA,other,
+home,focus-state-not-exposed,Custom control does not expose its state or state changes,4.1.2,A/AA,aria,
+news,alt-not-updated,Text alternative stays the same when the image content changes,1.1.1,A/AA,images,
+news,alt-placeholder,Alt text is a file name or filler instead of a description,1.1.1,A/AA,images,
+news,decorative-no-alt-attr,Decorative image has no alt attribute at all,1.1.1,A/AA,images,image-alt
+news,decorative-nonempty-alt,"Decorative image carries alt text, so it is read aloud",1.1.1,A/AA,images,
+news,img-missing-alt,"Image, image map area or image button has no alt attribute",1.1.1,A/AA,images,image-alt input-image-alt area-alt
+news,text-lookalike-image,Text-like image (such as a styled word) has no text equivalent,1.1.1,A/AA,images,
+news,visual-only-meaning,"Meaning shown only by visual styling, not in markup or text",1.3.1,A/AA,structure,
+news,structure-markup-misused,"Structural markup used for looks, not to show relationships",1.3.1,A/AA,structure,list listitem definition-list dlitem
+news,labels-not-associated,Visible labels are not tied to their form fields in code,1.3.1 4.1.2,A/AA,forms,label select-name
+news,reading-order-css,CSS positioning makes the reading order differ from the visual order,1.3.2,A/AA,structure,
+news,reading-order-linear,Content order does not make sense when read in sequence,1.3.2,A/AA,structure,
+news,layout-table-linear,Layout table reads in a confusing order when linearized,1.3.2,A/AA,tables,
+news,links-color-only,Links in text differ from plain text by color alone,1.4.1,A/AA,contrast,link-in-text-block
+news,contrast-low,Text contrast is below 4.5:1,1.4.3,A/AA,contrast,color-contrast
+news,fg-bg-not-paired,Text color set without a background color (or the reverse),1.4.3,A/AA,contrast,
+news,images-of-text,Text shown as images where real text would work,1.4.5,A/AA,images,
+news,pointer-only-handlers,Functions work only with a mouse (pointer-only event handlers),2.1.1,A/AA,keyboard,
+news,focus-removed,Script moves focus away as soon as an element receives it,2.1.1 2.4.7 3.2.1,A/AA,keyboard,
+news,no-bypass,No way to skip repeated navigation blocks,2.4.1,A/AA,structure,bypass
+news,title-not-descriptive,Page title does not describe the page,2.4.2,A/AA,structure,
+news,image-link-null-alt,Link whose only content is an image with empty alt,2.4.4 4.1.2,A/AA,links,link-name
+news,headings-not-marked,Text that looks like headings is not marked up as headings,1.3.1 2.4.6,A/AA,structure,
+news,focus-indicator-removed,CSS outline or border styling hides the keyboard focus,2.4.7,A/AA,keyboard,
+news,lang-missing,Page language is not declared,3.1.1,A/AA,language,html-has-lang
+news,select-changes-context,Choosing an option in a dropdown changes the page without warning,3.2.2,A/AA,forms,
+news,inconsistent-identification,Controls with the same function are labelled inconsistently,3.2.4,A/AA,other,
+news,form-control-no-label,A form control has no label at all,3.3.2,A/AA,forms,label select-name
+news,markup-errors,Broken start/end tags or misused attributes,4.1.1,A/AA,other,
+news,focus-state-not-exposed,Custom control does not expose its state or state changes,4.1.2,A/AA,aria,
+tickets,css-image-no-alt,"Information carried by CSS background images, with no text equivalent",1.1.1,A/AA,images,
+tickets,alt-not-updated,Text alternative stays the same when the image content changes,1.1.1,A/AA,images,
+tickets,alt-placeholder,Alt text is a file name or filler instead of a description,1.1.1,A/AA,images,
+tickets,decorative-no-alt-attr,Decorative image has no alt attribute at all,1.1.1,A/AA,images,image-alt
+tickets,decorative-nonempty-alt,"Decorative image carries alt text, so it is read aloud",1.1.1,A/AA,images,
+tickets,img-missing-alt,"Image, image map area or image button has no alt attribute",1.1.1,A/AA,images,image-alt input-image-alt area-alt
+tickets,text-lookalike-image,Text-like image (such as a styled word) has no text equivalent,1.1.1,A/AA,images,
+tickets,visual-only-meaning,"Meaning shown only by visual styling, not in markup or text",1.3.1,A/AA,structure,
+tickets,labels-not-associated,Visible labels are not tied to their form fields in code,1.3.1 4.1.2,A/AA,forms,label select-name
+tickets,layout-table-header-markup,Layout tables use data-table markup such as header cells,1.3.1,A/AA,tables,th-has-data-cells td-headers-attr
+tickets,layout-table-linear,Layout table reads in a confusing order when linearized,1.3.2,A/AA,tables,
+tickets,links-color-only,Links in text differ from plain text by color alone,1.4.1,A/AA,contrast,link-in-text-block
+tickets,fg-bg-not-paired,Text color set without a background color (or the reverse),1.4.3,A/AA,contrast,
+tickets,images-of-text,Text shown as images where real text would work,1.4.5,A/AA,images,
+tickets,pointer-only-handlers,Functions work only with a mouse (pointer-only event handlers),2.1.1,A/AA,keyboard,
+tickets,focus-removed,Script moves focus away as soon as an element receives it,2.1.1 2.4.7 3.2.1,A/AA,keyboard,
+tickets,no-bypass,No way to skip repeated navigation blocks,2.4.1,A/AA,structure,bypass
+tickets,title-not-descriptive,Page title does not describe the page,2.4.2,A/AA,structure,
+tickets,link-context-unrelated,Link purpose depends on text that is not near the link,2.4.4,A/AA,links,
+tickets,image-link-null-alt,Link whose only content is an image with empty alt,2.4.4 4.1.2,A/AA,links,link-name
+tickets,headings-not-marked,Text that looks like headings is not marked up as headings,1.3.1 2.4.6,A/AA,structure,
+tickets,focus-indicator-removed,CSS outline or border styling hides the keyboard focus,2.4.7,A/AA,keyboard,
+tickets,lang-missing,Page language is not declared,3.1.1,A/AA,language,html-has-lang
+tickets,select-changes-context,Choosing an option in a dropdown changes the page without warning,3.2.2,A/AA,forms,
+tickets,inconsistent-identification,Controls with the same function are labelled inconsistently,3.2.4,A/AA,other,
+tickets,form-control-no-label,A form control has no label at all,3.3.2,A/AA,forms,label select-name
+tickets,markup-errors,Broken start/end tags or misused attributes,4.1.1,A/AA,other,
+tickets,focus-state-not-exposed,Custom control does not expose its state or state changes,4.1.2,A/AA,aria,
+survey,alt-placeholder,Alt text is a file name or filler instead of a description,1.1.1,A/AA,images,
+survey,decorative-no-alt-attr,Decorative image has no alt attribute at all,1.1.1,A/AA,images,image-alt
+survey,decorative-nonempty-alt,"Decorative image carries alt text, so it is read aloud",1.1.1,A/AA,images,
+survey,img-missing-alt,"Image, image map area or image button has no alt attribute",1.1.1,A/AA,images,image-alt input-image-alt area-alt
+survey,text-lookalike-image,Text-like image (such as a styled word) has no text equivalent,1.1.1,A/AA,images,
+survey,visual-only-meaning,"Meaning shown only by visual styling, not in markup or text",1.3.1,A/AA,structure,
+survey,labels-not-associated,Visible labels are not tied to their form fields in code,1.3.1 4.1.2,A/AA,forms,label select-name
+survey,layout-table-header-markup,Layout tables use data-table markup such as header cells,1.3.1,A/AA,tables,th-has-data-cells td-headers-attr
+survey,layout-table-linear,Layout table reads in a confusing order when linearized,1.3.2,A/AA,tables,
+survey,links-color-only,Links in text differ from plain text by color alone,1.4.1,A/AA,contrast,link-in-text-block
+survey,required-color-only,Required or invalid fields marked only by color,1.4.1,A/AA,forms,
+survey,contrast-low,Text contrast is below 4.5:1,1.4.3,A/AA,contrast,color-contrast
+survey,fg-bg-not-paired,Text color set without a background color (or the reverse),1.4.3,A/AA,contrast,
+survey,images-of-text,Text shown as images where real text would work,1.4.5,A/AA,images,
+survey,pointer-only-handlers,Functions work only with a mouse (pointer-only event handlers),2.1.1,A/AA,keyboard,
+survey,focus-removed,Script moves focus away as soon as an element receives it,2.1.1 2.4.7 3.2.1,A/AA,keyboard,
+survey,no-bypass,No way to skip repeated navigation blocks,2.4.1,A/AA,structure,bypass
+survey,title-not-descriptive,Page title does not describe the page,2.4.2,A/AA,structure,
+survey,focus-order-dialog,A menu or dialog is far from its trigger in the focus order,2.4.3,A/AA,keyboard,
+survey,link-context-unrelated,Link purpose depends on text that is not near the link,2.4.4,A/AA,links,
+survey,image-link-null-alt,Link whose only content is an image with empty alt,2.4.4 4.1.2,A/AA,links,link-name
+survey,headings-not-marked,Text that looks like headings is not marked up as headings,1.3.1 2.4.6,A/AA,structure,
+survey,focus-indicator-removed,CSS outline or border styling hides the keyboard focus,2.4.7,A/AA,keyboard,
+survey,lang-missing,Page language is not declared,3.1.1,A/AA,language,html-has-lang
+survey,select-changes-context,Choosing an option in a dropdown changes the page without warning,3.2.2,A/AA,forms,
+survey,inconsistent-identification,Controls with the same function are labelled inconsistently,3.2.4,A/AA,other,
+survey,form-control-no-label,A form control has no label at all,3.3.2,A/AA,forms,label select-name
+survey,markup-errors,Broken start/end tags or misused attributes,4.1.1,A/AA,other,
+survey,focus-state-not-exposed,Custom control does not expose its state or state changes,4.1.2,A/AA,aria,

@@ -1,0 +1,71 @@
+{
+ "jobs": [
+  {
+   "id": 5001,
+   "internal_job_id": 5002,
+   "title": "508 Compliance Specialist",
+   "location": {
+    "name": "Remote"
+   },
+   "absolute_url": "https://job-boards.greenhouse.io/examplegov/jobs/5001",
+   "updated_at": "2026-12-08T09:00:00-05:00",
+   "first_published": "2026-12-08T09:00:00-05:00",
+   "metadata": null,
+   "company_name": "Example Gov Digital",
+   "content": "&lt;p&gt;We need a Section 508 tester.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Audit web apps against WCAG 2.1 AA&lt;/li&gt;&lt;li&gt;Test with screen readers such as JAWS and VoiceOver&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This is a 1099 contract role.&lt;/p&gt;&lt;p&gt;The contractor will not discharge or discriminate.&lt;/p&gt;",
+   "departments": [],
+   "offices": []
+  },
+  {
+   "id": 5002,
+   "internal_job_id": 5003,
+   "title": "QA/Test Engineer",
+   "location": {
+    "name": "Remote"
+   },
+   "absolute_url": "https://job-boards.greenhouse.io/examplegov/jobs/5002",
+   "updated_at": "2026-12-09T09:00:00-05:00",
+   "first_published": "2026-12-09T09:00:00-05:00",
+   "metadata": null,
+   "company_name": "Example Gov Digital",
+   "content": "&lt;p&gt;Manual and automated testing. Accessibility testing with ANDI is a plus.&lt;/p&gt;&lt;p&gt;This position is contingent upon contract award.&lt;/p&gt;",
+   "departments": [],
+   "offices": []
+  },
+  {
+   "id": 5003,
+   "internal_job_id": 5004,
+   "title": "Account Executive",
+   "location": {
+    "name": "Remote"
+   },
+   "absolute_url": "https://job-boards.greenhouse.io/examplegov/jobs/5003",
+   "updated_at": "2026-12-09T09:00:00-05:00",
+   "first_published": "2026-12-09T09:00:00-05:00",
+   "metadata": null,
+   "company_name": "Example Gov Digital",
+   "content": "&lt;p&gt;Sell accessibility products. Section 508, WCAG, JAWS, screen readers.&lt;/p&gt;",
+   "departments": [],
+   "offices": []
+  },
+  {
+   "id": 5004,
+   "internal_job_id": 5005,
+   "title": "Accessibility Tester",
+   "location": {
+    "name": "Tampa, FL"
+   },
+   "absolute_url": "https://job-boards.greenhouse.io/examplegov/jobs/5004",
+   "updated_at": "2026-12-07T09:00:00-05:00",
+   "first_published": "2026-12-07T09:00:00-05:00",
+   "metadata": null,
+   "company_name": "Example Gov Digital",
+   "content": "&lt;p&gt;Manual accessibility testing, Section 508, WCAG.&lt;/p&gt;&lt;p&gt;Benefits: 401(k), PTO.&lt;/p&gt;",
+   "departments": [],
+   "offices": []
+  }
+ ],
+ "meta": {
+  "total": 4
+ }
+}

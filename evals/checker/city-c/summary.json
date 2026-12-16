@@ -1,0 +1,23 @@
+{
+ "id": "city-c",
+ "pages": 2,
+ "axe_rows": 1,
+ "labelled": 1,
+ "rules": {
+  "color-contrast": {
+   "yes": 1
+  }
+ },
+ "found_real_by_type": {
+  "contrast": 1
+ },
+ "missed_by_type": {
+  "keyboard": 1,
+  "other": 1,
+  "links": 1
+ },
+ "missed_how_found": {
+  "keyboard": 2,
+  "ANDI": 1
+ }
+}

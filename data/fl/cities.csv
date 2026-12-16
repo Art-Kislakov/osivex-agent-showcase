@@ -1,0 +1,412 @@
+place,name,county,population
+00375,Alachua city,001,10612
+00625,Alford town,063,521
+00950,Altamonte Springs city,117,48000
+01000,Altha town,013,492
+01475,Anna Maria city,081,1023
+01625,Apalachicola city,037,2473
+01700,Apopka city,095,65552
+01750,Arcadia city,027,8046
+01775,Archer city,001,1159
+02250,Astatula town,069,2314
+02400,Atlantic Beach city,031,13245
+02500,Atlantis city,099,2140
+02550,Auburndale city,105,21369
+02681,Aventura city,086,39880
+02750,Avon Park city,055,10514
+03250,Baldwin town,031,1394
+03275,Bal Harbour village,086,3036
+03675,Bartow city,105,23617
+03725,Bascom town,063,92
+03975,Bay Harbor Islands town,086,6021
+04150,Bay Lake city,095,19
+04975,Bell town,041,579
+05075,Belleair town,103,4631
+05100,Belleair Beach city,103,1581
+05125,Belleair Bluffs city,103,2242
+05150,Belleair Shore town,103,72
+05200,Belle Glade city,099,17241
+05300,Belle Isle city,095,7688
+05375,Belleview city,083,6512
+06100,Beverly Beach town,035,521
+06600,Biscayne Park village,086,3062
+06925,Blountstown city,013,2272
+07300,Boca Raton city,099,101582
+07450,Bonifay city,059,2839
+07525,Bonita Springs city,071,57634
+07775,Bowling Green city,049,2448
+07875,Boynton Beach city,099,82396
+07950,Bradenton city,081,58014
+07975,Bradenton Beach city,081,921
+08175,Branford town,121,780
+08575,Briny Breezes town,099,533
+08600,Bristol city,077,936
+08700,Bronson town,075,1292
+08725,Brooker town,007,339
+08800,Brooksville city,053,10145
+09550,Bunnell city,035,4298
+09625,Bushnell city,119,3157
+09700,Callahan town,089,1830
+09725,Callaway city,005,14369
+09900,Campbellton town,063,200
+10250,Cape Canaveral city,009,9962
+10275,Cape Coral city,071,236264
+10725,Carrabelle city,037,2572
+10975,Caryville town,133,323
+11050,Casselberry city,117,31872
+11225,Cedar Key city,075,744
+11325,Center Hill city,119,1081
+11362,Century town,033,1799
+11800,Chattahoochee city,039,3011
+11925,Chiefland city,075,2456
+11975,Chipley city,133,3804
+12325,Cinco Bayou town,091,473
+12875,Clearwater city,103,114364
+12925,Clermont city,069,52812
+13000,Clewiston city,051,7594
+13050,Cloud Lake town,099,141
+13150,Cocoa city,009,19777
+13175,Cocoa Beach city,009,11314
+13275,Coconut Creek city,011,58626
+13400,Coleman city,119,803
+14125,Cooper City city,011,35030
+14250,Coral Gables city,086,49578
+14400,Coral Springs city,011,138783
+14850,Cottondale town,063,879
+15375,Crescent City city,107,1728
+15475,Crestview city,091,31193
+15575,Cross City town,029,1849
+15775,Crystal River city,017,3618
+15968,Cutler Bay town,086,44750
+16125,Dade City city,101,10173
+16335,Dania Beach city,011,32791
+16450,Davenport city,105,18110
+16475,Davie town,011,110851
+16525,Daytona Beach city,127,88471
+16550,Daytona Beach Shores city,127,5187
+16675,DeBary city,127,23544
+16725,Deerfield Beach city,011,89339
+16800,DeFuniak Springs city,131,7338
+16875,DeLand city,127,46346
+17100,Delray Beach city,099,69809
+17200,Deltona city,127,100267
+17325,Destin city,091,14046
+17935,Doral city,086,81634
+18550,Dundee town,105,6424
+18575,Dunedin city,103,35227
+18675,Dunnellon city,083,2056
+18875,Eagle Lake city,105,6415
+19650,Eatonville town,095,2333
+19725,Ebro town,133,249
+19825,Edgewater city,127,24795
+19900,Edgewood city,095,2845
+20650,El Portal village,086,1943
+21150,Estero village,071,38365
+21250,Esto town,059,353
+21350,Eustis city,069,25483
+21425,Everglades city,021,399
+21850,Fanning Springs city,075,1349
+22100,Fellsmere city,061,5025
+22175,Fernandina Beach city,089,13869
+22550,Flagler Beach city,035,5595
+22975,Florida City city,086,13576
+24000,Fort Lauderdale city,011,188677
+24100,Fort Meade city,105,5379
+24125,Fort Myers city,071,101581
+24150,Fort Myers Beach town,071,5287
+24300,Fort Pierce city,111,51737
+24475,Fort Walton Beach city,091,21097
+24500,Fort White town,023,665
+24825,Freeport city,131,7543
+24900,Frostproof city,105,3519
+24975,Fruitland Park city,069,9543
+25175,Gainesville city,001,148671
+26050,Glen Ridge town,099,217
+26075,Glen St. Mary town,003,510
+26250,Golden Beach town,086,1029
+26550,Golf village,099,271
+27000,Graceville city,063,2217
+27175,Grand Ridge town,063,925
+27256,Grant-Valkaria town,009,5982
+27322,Greenacres city,099,44736
+27400,Green Cove Springs city,019,10079
+27550,Greensboro town,039,468
+27575,Greenville town,079,778
+27600,Greenwood town,063,560
+27650,Gretna city,039,1296
+27800,Groveland city,069,25526
+28000,Gulf Breeze city,113,7067
+28175,Gulfport city,103,11404
+28275,Gulf Stream town,099,986
+28400,Haines City city,105,45973
+28452,Hallandale Beach city,011,42698
+28575,Hampton city,007,502
+29150,Havana town,039,1759
+29200,Haverhill town,099,2314
+29275,Hawthorne city,001,1505
+30000,Hialeah city,086,230968
+30025,Hialeah Gardens city,086,22777
+30200,Highland Beach town,099,4328
+30325,Highland Park village,105,293
+30525,High Springs city,001,6762
+30700,Hillcrest Heights town,105,284
+30750,Hilliard town,089,3161
+30850,Hillsboro Beach town,011,2015
+31350,Holly Hill city,127,13268
+32000,Hollywood city,011,157019
+32150,Holmes Beach city,081,3027
+32275,Homestead city,086,86242
+32650,Horseshoe Beach town,029,165
+32775,Howey-in-the-Hills town,069,1857
+33150,Hypoluxo town,099,2954
+33375,Indialantic town,009,3096
+33425,Indian Creek village,086,86
+33450,Indian Harbour Beach city,009,8914
+33600,Indian River Shores town,061,4467
+33625,Indian Rocks Beach city,103,3563
+33675,Indian Shores town,103,1167
+33700,Indiantown village,085,6826
+33800,Inglis town,075,1640
+33900,Interlachen town,107,1502
+33950,Inverness city,017,7796
+34132,"Islamorada, Village of Islands village",087,6955
+35000,Jacksonville city,031,1017689
+35050,Jacksonville Beach city,031,23615
+35200,Jacob City city,063,230
+35375,Jasper city,047,3444
+35425,Jay town,113,594
+35525,Jennings town,047,766
+35850,Juno Beach town,099,3935
+35875,Jupiter town,099,62350
+35900,Jupiter Inlet Colony town,099,457
+35925,Jupiter Island town,085,841
+36175,Kenneth City town,103,4868
+36300,Key Biscayne village,086,14815
+36325,Key Colony Beach city,087,741
+36475,Keystone Heights city,019,1579
+36550,Key West city,087,24999
+36950,Kissimmee city,097,85591
+37225,LaBelle city,051,5754
+37300,La Crosse town,001,323
+37375,Lady Lake town,069,17496
+37525,Lake Alfred city,105,10107
+37625,Lake Buena Vista city,095,25
+37650,Lake Butler city,125,1921
+37775,Lake City city,023,12788
+37800,Lake Clarke Shores town,099,3597
+37975,Lake Hamilton town,105,3007
+38025,Lake Helen city,127,2994
+38250,Lakeland city,105,125520
+38425,Lake Mary city,117,16789
+38600,Lake Park town,099,9125
+38625,Lake Placid town,055,2599
+38950,Lake Wales city,105,18650
+39081,Lake Worth Beach city,099,43970
+39375,Lantana town,099,12449
+39425,Largo city,103,80690
+39475,Lauderdale-by-the-Sea town,011,6280
+39525,Lauderdale Lakes city,011,36898
+39550,Lauderhill city,011,75668
+39650,Laurel Hill city,091,563
+39700,Lawtey city,007,685
+39725,Layton city,087,209
+39750,Lazy Lake village,011,38
+39850,Lee town,079,379
+39875,Leesburg city,069,38905
+40450,Lighthouse Point city,011,10756
+40875,Live Oak city,121,7248
+41150,Longboat Key town,115,7359
+41250,Longwood city,117,16892
+41577,Loxahatchee Groves town,099,3549
+41825,Lynn Haven city,005,22479
+41950,Macclenny city,003,8251
+42150,McIntosh town,083,551
+42400,Madeira Beach city,103,3940
+42425,Madison city,079,2988
+42575,Maitland city,095,19511
+42625,Malabar town,009,3175
+42650,Malone town,063,1865
+42700,Manalapan town,099,445
+42900,Mangonia Park town,099,2667
+43000,Marathon city,087,10060
+43083,Marco Island city,021,16421
+43125,Margate city,011,60070
+43175,Marianna city,063,7289
+43250,Marineland town,035,9
+43375,Mary Esther city,091,4093
+43425,Mascotte city,069,10150
+43575,Mayo town,067,1119
+43900,Medley town,086,1075
+43975,Melbourne city,009,87097
+44000,Melbourne Beach town,009,3260
+44075,Melbourne Village town,009,679
+44300,Mexico Beach city,005,1275
+45000,Miami city,086,489812
+45025,Miami Beach city,086,81594
+45060,Miami Gardens city,086,113579
+45100,Miami Lakes town,086,33067
+45175,Miami Shores village,086,11669
+45200,Miami Springs city,086,13611
+45225,Micanopy town,001,653
+45425,Midway city,039,3482
+45750,Milton city,113,11440
+45900,Minneola city,069,21064
+45975,Miramar city,011,142570
+46500,Monticello city,065,2767
+46525,Montverde town,069,1836
+46550,Moore Haven city,043,1745
+47050,Mount Dora city,069,18791
+47200,Mulberry city,105,4573
+47625,Naples city,021,20114
+48100,Neptune Beach city,031,7020
+48200,Newberry city,001,8618
+48500,New Port Richey city,101,18299
+48625,New Smyrna Beach city,127,33182
+48750,Niceville city,091,17948
+48900,Noma town,059,212
+49225,North Bay Village city,086,8099
+49425,North Lauderdale city,011,45733
+49450,North Miami city,086,60884
+49475,North Miami Beach city,086,46236
+49600,North Palm Beach village,099,13319
+49675,North Port city,115,96551
+49725,North Redington Beach town,103,1444
+50450,Oak Hill city,127,2188
+50525,Oakland town,095,3774
+50575,Oakland Park city,011,45332
+50750,Ocala city,083,71753
+50875,Ocean Breeze town,085,402
+50950,Ocean Ridge town,099,1868
+51075,Ocoee city,095,51932
+51200,Okeechobee city,093,5811
+51350,Oldsmar city,103,14521
+51650,Opa-locka city,086,16177
+51825,Orange City city,127,15309
+52125,Orange Park town,019,8953
+52175,Orchid town,061,554
+53000,Orlando city,095,333888
+53150,Ormond Beach city,127,44692
+53500,Otter Creek town,075,117
+53575,Oviedo city,117,41317
+53800,Pahokee city,099,5794
+53875,Palatka city,107,10872
+54000,Palm Bay city,009,148092
+54025,Palm Beach town,099,9423
+54075,Palm Beach Gardens city,099,63883
+54150,Palm Beach Shores town,099,1350
+54200,Palm Coast city,035,109886
+54250,Palmetto city,081,13562
+54275,Palmetto Bay village,086,24886
+54425,Palm Shores town,009,1209
+54450,Palm Springs village,099,28303
+54700,Panama City city,005,37806
+54725,Panama City Beach city,005,20375
+55075,Parker city,005,4832
+55125,Parkland city,011,39186
+55475,Paxton town,131,695
+55750,Pembroke Park town,011,6425
+55775,Pembroke Pines city,011,176714
+55875,Penney Farms town,019,835
+55925,Pensacola city,033,53817
+56150,Perry city,123,7330
+56425,Pierson town,127,1555
+56625,Pinecrest village,086,18635
+56975,Pinellas Park city,103,52295
+57425,Plantation city,011,99183
+57550,Plant City city,057,44118
+57950,Polk City town,105,3082
+58025,Pomona Park town,107,824
+58050,Pompano Beach city,011,117211
+58175,Ponce de Leon town,059,521
+58200,Ponce Inlet town,127,3470
+58575,Port Orange city,127,66395
+58600,Port Richey city,101,3655
+58675,Port St. Joe city,045,3995
+58715,Port St. Lucie city,111,268062
+59200,Punta Gorda city,015,20383
+59325,Quincy city,039,8162
+59400,Raiford town,125,226
+59675,Reddick town,083,535
+59725,Redington Beach town,103,1355
+59750,Redington Shores town,103,2118
+60975,Riviera Beach city,099,39357
+61500,Rockledge city,009,31343
+62100,Royal Palm Beach village,099,42477
+62425,Safety Harbor city,103,16624
+62500,St. Augustine city,109,16141
+62525,St. Augustine Beach city,109,6810
+62625,St. Cloud city,097,74960
+62775,St. Leo town,101,2468
+62800,St. Lucie Village town,111,642
+62825,St. Marks city,129,320
+62885,St. Pete Beach city,103,8553
+63000,St. Petersburg city,103,264033
+63375,San Antonio city,101,1603
+63650,Sanford city,117,67483
+63700,Sanibel city,071,6303
+64175,Sarasota city,115,58458
+64400,Satellite Beach city,009,11365
+64725,Sea Ranch Lakes village,011,567
+64825,Sebastian city,061,27352
+64875,Sebring city,055,12059
+64975,Seminole city,103,18997
+65225,Sewall's Point town,085,2078
+65425,Shalimar town,091,758
+66725,Sneads town,063,1784
+66925,Sopchoppy city,129,487
+67175,South Bay city,099,5140
+67325,South Daytona city,127,13894
+67550,South Miami city,086,13660
+67650,South Palm Beach town,099,1488
+67675,South Pasadena city,103,5169
+68135,Southwest Ranches town,011,7773
+68275,Springfield city,005,8551
+68525,Starke city,007,5963
+68875,Stuart city,085,19451
+69555,Sunny Isles Beach city,086,22395
+69700,Sunrise city,011,98846
+70075,Surfside town,086,5591
+70345,Sweetwater city,086,20828
+70600,Tallahassee city,073,204902
+70675,Tamarac city,011,74134
+71000,Tampa city,057,413554
+71150,Tarpon Springs city,103,25602
+71225,Tavares city,069,22490
+71400,Temple Terrace city,057,27075
+71525,Tequesta village,099,6299
+71900,Titusville city,009,49800
+72325,Treasure Island city,103,6397
+72350,Trenton city,041,2296
+73025,Umatilla city,069,4199
+73675,Valparaiso city,091,4896
+73900,Venice city,115,30477
+74125,Vernon city,133,755
+74150,Vero Beach city,061,17603
+74575,Virginia Gardens village,086,2307
+74925,Waldo city,001,814
+75375,Wauchula city,049,4946
+75450,Wausau town,133,394
+75600,Webster city,119,989
+75750,Welaka town,107,786
+75812,Wellington village,099,62662
+76417,Westlake city,099,9042
+76500,West Melbourne city,009,31285
+76525,West Miami city,086,7125
+76582,Weston city,011,69588
+76600,West Palm Beach city,099,127189
+76658,West Park city,011,15444
+76975,Westville town,059,274
+77100,Wewahitchka city,045,2213
+77400,White Springs town,047,759
+77675,Wildwood city,119,19436
+77825,Williston city,075,3456
+78000,Wilton Manors city,011,11655
+78050,Windermere town,095,3344
+78250,Winter Garden city,095,48063
+78275,Winter Haven city,105,62313
+78300,Winter Park city,095,30444
+78325,Winter Springs city,117,39585
+78775,Worthington Springs town,125,380
+78925,Yankeetown town,075,637
+79225,Zephyrhills city,101,22447
+79250,Zolfo Springs town,049,1754

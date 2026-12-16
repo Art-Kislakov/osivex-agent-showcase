@@ -1,0 +1,9 @@
+.env
+.venv/
+out/
+__pycache__/
+vendor/axe.min.js
+.idea/
+targets.csv
+secrets/
+config/profile.toml

@@ -1,0 +1,138 @@
+[
+ {
+  "id": "direct-1",
+  "track": "Direct",
+  "org": "City of Harlow Springs",
+  "video_url": "https://www.loom.com/share/osivex-eval-demo-direct-1",
+  "model": "claude-sonnet-5-5",
+  "subject": "A quick accessibility note on the City of Harlow Springs homepage",
+  "body": "Hi Dana,\n\nI run OSIVEX, an accessibility testing firm in Boca Raton. On your homepage, several links are announced only as \"link\", so a screen reader user can't tell where they lead.\n\nI recorded a short clip of what that sounds like: https://www.loom.com/share/osivex-eval-demo-direct-1\n\nThe DOJ's ADA Title II web rule has a compliance date of April 26, 2027 for public entities serving 50,000 or more people.\n\nI'm a DHS-certified Trusted Tester with Section 508 testing experience on federal government projects, and I write short plain-language reports like this sample: https://osivex.com/sample. If it helps, I'm happy to check three key pages for free and send you what I find.",
+  "signature": "Art Kislakov, DHS-Certified Trusted Tester\nOSIVEX | Website Accessibility Audits\nhttps://osivex.com/audits\nP.O. Box 0000, Boca Raton, FL 33431 (placeholder)\nNot the right person? Just reply \"stop\" and I won't follow up.",
+  "problems_at_generation": []
+ },
+ {
+  "id": "direct-2",
+  "track": "Direct",
+  "org": "Bracken County",
+  "video_url": null,
+  "model": "claude-sonnet-5-5",
+  "subject": "A quick accessibility note on the Bracken County website",
+  "body": "Hello,\n\nI run OSIVEX, an accessibility testing firm in Boca Raton. On your Permits and Applications page, a few buttons are announced only as \"button\", so a resident using a screen reader can't tell what they do.\n\nThe DOJ's ADA Title II web rule has a compliance date of April 26, 2028 for public entities serving fewer than 50,000 people.\n\nAs a DHS-certified Trusted Tester with Section 508 testing experience on federal government projects, I write short plain-language reports like this sample: https://osivex.com/sample. Happy to run the same check on three key pages for free and send you what I find, if it helps.",
+  "signature": "Art Kislakov, DHS-Certified Trusted Tester\nOSIVEX | Website Accessibility Audits\nhttps://osivex.com/audits\nP.O. Box 0000, Boca Raton, FL 33431 (placeholder)\nNot the right person? Just reply \"stop\" and I won't follow up.",
+  "problems_at_generation": []
+ },
+ {
+  "id": "direct-3",
+  "track": "Direct",
+  "org": "Fairmont Valley School District",
+  "video_url": "https://www.loom.com/share/osivex-eval-demo-direct-3",
+  "model": "claude-sonnet-5-5",
+  "subject": "A quick accessibility note on the Fairmont Valley School District website",
+  "body": "Hi Luis,\n\nI run OSIVEX, an accessibility testing firm in Boca Raton. On your enrollment page, a few form fields have no label, so a screen reader user hears an empty \"edit text\" and must guess.\n\nI recorded a short clip of what that sounds like: https://www.loom.com/share/osivex-eval-demo-direct-3\n\nThe DOJ's ADA Title II web rule has a compliance date of April 26, 2027 for public entities serving 50,000 or more people.\n\nI'm a DHS-certified Trusted Tester with Section 508 testing experience on federal government projects, and I write short plain-language reports like this sample: https://osivex.com/sample. If you'd like, I can check three key pages for free and send you what I find.",
+  "signature": "Art Kislakov, DHS-Certified Trusted Tester\nOSIVEX | Website Accessibility Audits\nhttps://osivex.com/audits\nP.O. Box 0000, Boca Raton, FL 33431 (placeholder)\nNot the right person? Just reply \"stop\" and I won't follow up.",
+  "problems_at_generation": [
+   "Body has 111 words (target 70-110)"
+  ]
+ },
+ {
+  "id": "direct-4",
+  "track": "Direct",
+  "org": "Northgate Family Clinic",
+  "video_url": null,
+  "model": "claude-sonnet-5-5",
+  "subject": "A quick accessibility note on the Northgate Family Clinic website",
+  "body": "Hello,\n\nI run OSIVEX, an accessibility testing firm in Boca Raton. On your Request an Appointment page, a few form fields have no label, so a screen reader user hears an empty \"edit text\" and has to guess.\n\nThe HHS Section 504 rule has a compliance date of May 11, 2027 for providers with 15 or more employees that receive federal funds (such as Medicare or Medicaid).\n\nAs a DHS-certified Trusted Tester with Section 508 testing experience on federal government projects, I write short plain-language reports like this sample: https://osivex.com/sample. Happy to run the same check on three key pages for free, if it helps.",
+  "signature": "Art Kislakov, DHS-Certified Trusted Tester\nOSIVEX | Website Accessibility Audits\nhttps://osivex.com/audits\nP.O. Box 0000, Boca Raton, FL 33431 (placeholder)\nNot the right person? Just reply \"stop\" and I won't follow up.",
+  "problems_at_generation": []
+ },
+ {
+  "id": "partner-1",
+  "track": "Partner",
+  "org": "Bluefin Web Studio",
+  "video_url": "https://www.loom.com/share/osivex-eval-demo-partner-1",
+  "model": "claude-sonnet-5-5",
+  "subject": "Accessibility note on the City of Harlow Springs site, for Bluefin Web Studio",
+  "body": "Hi Maya,\n\nI run OSIVEX, an accessibility testing firm in Boca Raton. While testing the City of Harlow Springs site you built, I noticed several links on the homepage that a screen reader announces only as \"link\". It's common and easy to miss.\n\nI recorded a short clip showing what that sounds like: https://www.loom.com/share/osivex-eval-demo-partner-1\n\nI'm a DHS-certified Trusted Tester with Section 508 testing experience on federal government projects.\n\nHere's a sample report: https://osivex.com/sample. Happy to run a free check of 3 key pages on the City of Harlow Springs site, white-label if you prefer.",
+  "signature": "Art Kislakov, DHS-Certified Trusted Tester\nOSIVEX | Website Accessibility Audits\nhttps://osivex.com/audits\nP.O. Box 0000, Boca Raton, FL 33431 (placeholder)\nNot the right person? Just reply \"stop\" and I won't follow up.",
+  "problems_at_generation": []
+ },
+ {
+  "id": "partner-2",
+  "track": "Partner",
+  "org": "Copperline Digital",
+  "video_url": null,
+  "model": "claude-sonnet-5-5",
+  "subject": "Accessibility note on the Northgate Family Clinic site, for Copperline Digital",
+  "body": "Hello,\n\nI run OSIVEX, an accessibility testing firm in Boca Raton. While testing the Northgate Family Clinic site you built, I noticed a few form fields on the appointment request page have no label, so a screen reader user hears an empty \"edit text\" and has to guess. It's common and easy to miss.\n\nI'm a DHS-certified Trusted Tester with Section 508 testing experience on federal government projects. Public-sector and healthcare clients increasingly ask for this testing.\n\nHere is a sample of what my manual audit reports look like: https://osivex.com/sample\n\nHappy to run a free check of 3 key pages on the Northgate Family Clinic site and send you what I find, white-label if you prefer.",
+  "signature": "Art Kislakov, DHS-Certified Trusted Tester\nOSIVEX | Website Accessibility Audits\nhttps://osivex.com/audits\nP.O. Box 0000, Boca Raton, FL 33431 (placeholder)\nNot the right person? Just reply \"stop\" and I won't follow up.",
+  "problems_at_generation": [
+   "Body has 116 words (target 70-110)"
+  ]
+ },
+ {
+  "id": "partner-3",
+  "track": "Partner",
+  "org": "Granite & Pine Creative",
+  "video_url": null,
+  "model": "claude-sonnet-5-5",
+  "subject": "Accessibility note on the Bracken County site, for Granite & Pine Creative",
+  "body": "Hi Chris,\n\nI run OSIVEX, an accessibility testing firm in Boca Raton. While testing the Bracken County site you built, I noticed that a few buttons on the Permits and Applications page are announced only as \"button\", with no hint of what they do. It's common and easy to miss.\n\nAs a DHS-certified Trusted Tester with Section 508 testing experience on federal government projects, I see this often. Public-sector and healthcare clients increasingly ask for this testing.\n\nHere is a sample report: https://osivex.com/sample\n\nIf you'd like, I can check 3 key pages on the Bracken County site for free and send you what I find, white-label if you prefer.",
+  "signature": "Art Kislakov, DHS-Certified Trusted Tester\nOSIVEX | Website Accessibility Audits\nhttps://osivex.com/audits\nP.O. Box 0000, Boca Raton, FL 33431 (placeholder)\nNot the right person? Just reply \"stop\" and I won't follow up.",
+  "problems_at_generation": []
+ },
+ {
+  "id": "partner-4",
+  "track": "Partner",
+  "org": "Lumen Street Agency",
+  "video_url": "https://www.loom.com/share/osivex-eval-demo-partner-4",
+  "model": "claude-sonnet-5-5",
+  "subject": "Accessibility note on the Fairmont Valley School District site, for Lumen Street Agency",
+  "body": "Hello,\n\nI run OSIVEX, an accessibility testing firm in Boca Raton. While testing the Fairmont Valley School District site you built, I noticed that a few form fields on the enrollment page have no label, so a screen reader user hears an empty \"edit text\" and has to guess. It's common and easy to miss.\n\nI recorded a short clip showing what that sounds like: https://www.loom.com/share/osivex-eval-demo-partner-4\n\nI'm a DHS-certified Trusted Tester with Section 508 testing experience on federal government projects.\n\nHere is a sample report: https://osivex.com/sample\n\nHappy to run a free check of 3 key pages on the Fairmont Valley School District site, white-label if you prefer.",
+  "signature": "Art Kislakov, DHS-Certified Trusted Tester\nOSIVEX | Website Accessibility Audits\nhttps://osivex.com/audits\nP.O. Box 0000, Boca Raton, FL 33431 (placeholder)\nNot the right person? Just reply \"stop\" and I won't follow up.",
+  "problems_at_generation": []
+ },
+ {
+  "id": "hire-1",
+  "track": "Hire-1099",
+  "org": "Meridian Access Partners",
+  "video_url": null,
+  "model": "claude-sonnet-5-5",
+  "subject": "1099 accessibility tester for Meridian Access Partners",
+  "body": "Hi Jordan,\n\nI'm Art Kislakov. I run OSIVEX, an accessibility testing firm in Boca Raton.\n\nAs a DHS-certified Trusted Tester with Section 508 testing experience on federal government projects, I do manual testing with JAWS, VoiceOver and ANDI.\n\nI'm available as a 1099 tester for Section 508 and WCAG 2.1 AA testing on your projects, including overflow work. Here is a sample of my reports: https://osivex.com/sample\n\nDo you bring on 1099 testers when your team has overflow?",
+  "signature": "Art Kislakov, DHS-Certified Trusted Tester\nOSIVEX | Website Accessibility Audits\nhttps://osivex.com/audits\nP.O. Box 0000, Boca Raton, FL 33431 (placeholder)\nNot the right person? Just reply \"stop\" and I won't follow up.",
+  "problems_at_generation": []
+ },
+ {
+  "id": "hire-2",
+  "track": "Hire-1099",
+  "org": "Clearpath 508 Services",
+  "video_url": null,
+  "model": "claude-sonnet-5-5",
+  "subject": "1099 accessibility tester for Clearpath 508 Services",
+  "body": "Hello,\n\nI'm Art Kislakov. I run OSIVEX, an accessibility testing firm in Boca Raton.\n\nAs a DHS-certified Trusted Tester with Section 508 testing experience on federal government projects, I test manually with JAWS, VoiceOver and ANDI.\n\nI'm available as a 1099 tester for Section 508 and WCAG 2.1 AA testing on your projects, including overflow work. Here is an example of how my reports look: https://osivex.com/sample\n\nDo you bring on 1099 testers when your team has more work than it can cover?",
+  "signature": "Art Kislakov, DHS-Certified Trusted Tester\nOSIVEX | Website Accessibility Audits\nhttps://osivex.com/audits\nP.O. Box 0000, Boca Raton, FL 33431 (placeholder)\nNot the right person? Just reply \"stop\" and I won't follow up.",
+  "problems_at_generation": []
+ },
+ {
+  "id": "hire-3",
+  "track": "Hire-1099",
+  "org": "Northstar Inclusive Design",
+  "video_url": null,
+  "model": "claude-sonnet-5-5",
+  "subject": "1099 accessibility tester for Northstar Inclusive Design",
+  "body": "Hi Avery,\n\nI'm Art Kislakov. I run OSIVEX, an accessibility testing firm in Boca Raton.\n\nAs a DHS-certified Trusted Tester with Section 508 testing experience on federal government projects, I test manually with JAWS, VoiceOver and ANDI.\n\nI'm available as a 1099 tester for Section 508 and WCAG 2.1 AA testing on your projects, including overflow work. Here is an example of my reports: https://osivex.com/sample\n\nDo you bring on 1099 testers when your team has more projects than it can cover?",
+  "signature": "Art Kislakov, DHS-Certified Trusted Tester\nOSIVEX | Website Accessibility Audits\nhttps://osivex.com/audits\nP.O. Box 0000, Boca Raton, FL 33431 (placeholder)\nNot the right person? Just reply \"stop\" and I won't follow up.",
+  "problems_at_generation": []
+ },
+ {
+  "id": "hire-4",
+  "track": "Hire-1099",
+  "org": "Keystone Federal Accessibility",
+  "video_url": null,
+  "model": "claude-sonnet-5-5",
+  "subject": "1099 accessibility tester for Keystone Federal Accessibility",
+  "body": "Hello,\n\nI'm Art Kislakov. I run OSIVEX, an accessibility testing firm in Boca Raton.\n\nAs a DHS-certified Trusted Tester with Section 508 testing experience on federal government projects, I test manually with JAWS, VoiceOver and ANDI.\n\nI'm available as a 1099 tester for Section 508 and WCAG 2.1 AA testing on your projects, including overflow work. Here is an example of my reports: https://osivex.com/sample\n\nDo you bring on 1099 testers when your team has more projects than capacity?",
+  "signature": "Art Kislakov, DHS-Certified Trusted Tester\nOSIVEX | Website Accessibility Audits\nhttps://osivex.com/audits\nP.O. Box 0000, Boca Raton, FL 33431 (placeholder)\nNot the right person? Just reply \"stop\" and I won't follow up.",
+  "problems_at_generation": []
+ }
+]

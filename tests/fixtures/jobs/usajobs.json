@@ -1,0 +1,215 @@
+{
+ "LanguageCode": "EN",
+ "SearchParameters": {},
+ "SearchResult": {
+  "SearchResultCount": 4,
+  "SearchResultCountAll": 4,
+  "SearchResultItems": [
+   {
+    "MatchedObjectId": "EX-1001",
+    "MatchedObjectDescriptor": {
+     "PositionID": "EX-1001",
+     "PositionTitle": "IT Specialist (Section 508 Accessibility)",
+     "PositionURI": "https://www.usajobs.gov:443/job/900000001",
+     "ApplyURI": [
+      "https://www.usajobs.gov:443/job/900000001/apply"
+     ],
+     "PositionLocationDisplay": "Anywhere in the U.S. (remote job)",
+     "PositionLocation": [
+      {
+       "LocationName": "Anywhere in the U.S. (remote job)"
+      }
+     ],
+     "OrganizationName": "Example Agency",
+     "DepartmentName": "Department of Examples",
+     "JobCategory": [
+      {
+       "Name": "Information Technology Management",
+       "Code": "2210"
+      }
+     ],
+     "PositionSchedule": [
+      {
+       "Name": "Full-time",
+       "Code": "1"
+      }
+     ],
+     "PositionOfferingType": [
+      {
+       "Name": "Permanent",
+       "Code": "15317"
+      }
+     ],
+     "QualificationSummary": "Qualifications are described in the announcement.",
+     "PublicationStartDate": "2026-12-10T00:00:00.0000",
+     "ApplicationCloseDate": "2027-01-15T23:59:59.9970",
+     "UserArea": {
+      "Details": {
+       "JobSummary": "Serves as the Section 508 program tester for the agency.",
+       "MajorDuties": [
+        "Tests web content with the DHS Trusted Tester process.",
+        "Uses JAWS and ANDI to verify WCAG 2.1 AA conformance."
+       ],
+       "SecurityClearance": "Public Trust - Background Investigation",
+       "RemoteIndicator": true
+      },
+      "IsRadialSearch": false
+     }
+    }
+   },
+   {
+    "MatchedObjectId": "EX-1002",
+    "MatchedObjectDescriptor": {
+     "PositionID": "EX-1002",
+     "PositionTitle": "IT Specialist (Accessibility)",
+     "PositionURI": "https://www.usajobs.gov/job/900000002",
+     "ApplyURI": [
+      "https://www.usajobs.gov/job/900000002/apply"
+     ],
+     "PositionLocationDisplay": "Washington, District of Columbia",
+     "PositionLocation": [
+      {
+       "LocationName": "Washington, District of Columbia"
+      }
+     ],
+     "OrganizationName": "Example Agency",
+     "DepartmentName": "Department of Examples",
+     "JobCategory": [
+      {
+       "Name": "Information Technology Management",
+       "Code": "2210"
+      }
+     ],
+     "PositionSchedule": [
+      {
+       "Name": "Full-time",
+       "Code": "1"
+      }
+     ],
+     "PositionOfferingType": [
+      {
+       "Name": "Permanent",
+       "Code": "15317"
+      }
+     ],
+     "QualificationSummary": "Qualifications are described in the announcement.",
+     "PublicationStartDate": "2026-12-12T00:00:00.0000",
+     "ApplicationCloseDate": "2027-01-15T23:59:59.9970",
+     "UserArea": {
+      "Details": {
+       "JobSummary": "Leads Section 508 accessibility reviews for classified systems.",
+       "MajorDuties": [
+        "Reviews WCAG conformance reports."
+       ],
+       "SecurityClearance": "Top Secret/SCI",
+       "RemoteIndicator": false
+      },
+      "IsRadialSearch": false
+     }
+    }
+   },
+   {
+    "MatchedObjectId": "EX-1003",
+    "MatchedObjectDescriptor": {
+     "PositionID": "EX-1003",
+     "PositionTitle": "Accessibility Program Specialist",
+     "PositionURI": "https://www.usajobs.gov/job/900000003",
+     "ApplyURI": [
+      "https://www.usajobs.gov/job/900000003/apply"
+     ],
+     "PositionLocationDisplay": "Anywhere in the U.S. (remote job)",
+     "PositionLocation": [
+      {
+       "LocationName": "Anywhere in the U.S. (remote job)"
+      }
+     ],
+     "OrganizationName": "Example Agency",
+     "DepartmentName": "Department of Examples",
+     "JobCategory": [
+      {
+       "Name": "Information Technology Management",
+       "Code": "2210"
+      }
+     ],
+     "PositionSchedule": [
+      {
+       "Name": "Full-time",
+       "Code": "1"
+      }
+     ],
+     "PositionOfferingType": [
+      {
+       "Name": "Permanent",
+       "Code": "15317"
+      }
+     ],
+     "QualificationSummary": "Qualifications are described in the announcement.",
+     "PublicationStartDate": "2026-10-01T00:00:00.0000",
+     "ApplicationCloseDate": "2027-01-15T23:59:59.9970",
+     "UserArea": {
+      "Details": {
+       "JobSummary": "Runs the Section 508 program.",
+       "MajorDuties": [
+        "Trusted Tester reviews."
+       ],
+       "SecurityClearance": "Not Required",
+       "RemoteIndicator": true
+      },
+      "IsRadialSearch": false
+     }
+    }
+   },
+   {
+    "MatchedObjectId": "EX-1004",
+    "MatchedObjectDescriptor": {
+     "PositionID": "EX-1004",
+     "PositionTitle": "Budget Analyst",
+     "PositionURI": "https://www.usajobs.gov/job/900000004",
+     "ApplyURI": [
+      "https://www.usajobs.gov/job/900000004/apply"
+     ],
+     "PositionLocationDisplay": "Miami, Florida",
+     "PositionLocation": [
+      {
+       "LocationName": "Miami, Florida"
+      }
+     ],
+     "OrganizationName": "Example Agency",
+     "DepartmentName": "Department of Examples",
+     "JobCategory": [
+      {
+       "Name": "Information Technology Management",
+       "Code": "2210"
+      }
+     ],
+     "PositionSchedule": [
+      {
+       "Name": "Full-time",
+       "Code": "1"
+      }
+     ],
+     "PositionOfferingType": [
+      {
+       "Name": "Permanent",
+       "Code": "15317"
+      }
+     ],
+     "QualificationSummary": "Qualifications are described in the announcement.",
+     "PublicationStartDate": "2026-12-11T00:00:00.0000",
+     "ApplicationCloseDate": "2027-01-15T23:59:59.9970",
+     "UserArea": {
+      "Details": {
+       "JobSummary": "Prepares budgets.",
+       "MajorDuties": [
+        "Budgets."
+       ],
+       "SecurityClearance": "Not Required",
+       "RemoteIndicator": false
+      },
+      "IsRadialSearch": false
+     }
+    }
+   }
+  ]
+ }
+}

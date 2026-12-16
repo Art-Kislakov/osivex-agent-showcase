@@ -1,0 +1,47 @@
+# Job finder sources (Stage 7, osivex/job_sources.py). Only official APIs and public
+# job-board feeds the companies publish themselves. No LinkedIn, Indeed, Glassdoor or
+# scraping of any kind. Terms checked on 2026-12-15: docs/stage-7-summary.md.
+
+# USAJOBS Search API (OPM). Needs USAJOBS_API_KEY and USAJOBS_EMAIL (the address the key
+# was requested with) in .env / GitHub Secrets; without them the source is skipped with a
+# warning. One request per query, Public jobs only, posted in the last max-age days.
+[usajobs]
+enabled = true
+results_per_page = 100
+queries = [
+  { Keyword = "Section 508" },
+  { Keyword = "Trusted Tester" },
+  { Keyword = "accessibility tester" },
+  { Keyword = "508 compliance" },
+  { Keyword = "accessibility", JobCategoryCode = "2210" },
+]
+
+# Public company job boards (Greenhouse Job Board API, Ashby Posting API: read-only,
+# no key). `token` was checked against the board's own company name on 2026-12-15.
+# `subcontractor = true`: a matching non-W2 job makes the company a Hire-1099 target
+# (Art, 2026-12-15). `website` is the company's own site, where the contact finder looks
+# for a published address (rule 5).
+# This copy keeps two example boards, one per ATS; the working repository lists more.
+[[boards]]
+company = "Level Access"
+ats = "greenhouse"
+token = "levelaccess"
+website = "https://www.levelaccess.com"
+subcontractor = true
+
+[[boards]]
+company = "Ad Hoc"
+ats = "ashby"
+token = "ad-hoc"
+website = "https://adhoc.team"
+subcontractor = true
+
+# Excluded on purpose:
+# - accessiBe (Greenhouse `accessibe`): overlay vendor (Art, 2026-12-15).
+# - Ashby `fable` is Fable Security, not Fable (accessibility); makeitfable.com/careers is 404.
+
+# No public feed: the agent never fetches these. The --daily summary lists them on
+# Mondays so Art can look by hand. One example here; the working repository lists more.
+[[manual]]
+company = "Deque Systems"
+url = "https://www.deque.com/company/careers/"

@@ -1,0 +1,73 @@
+{
+ "apiVersion": "1",
+ "jobs": [
+  {
+   "id": "a-1",
+   "title": "Senior QA Engineer (Accessibility)",
+   "department": "Delivery",
+   "team": "Delivery",
+   "employmentType": "FullTime",
+   "location": "Remote",
+   "secondaryLocations": [],
+   "publishedAt": "2026-12-11T15:00:00.000+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "jobUrl": "https://jobs.ashbyhq.com/example-team/a-1",
+   "applyUrl": "https://jobs.ashbyhq.com/example-team/a-1/application",
+   "descriptionPlain": "Manual QA for federal web apps. WCAG 2.1, screen readers, VoiceOver. Public Trust required.",
+   "descriptionHtml": "<p>Manual QA for federal web apps. WCAG 2.1, screen readers, VoiceOver. Public Trust required.</p>"
+  },
+  {
+   "id": "a-2",
+   "title": "Accessibility Auditor",
+   "department": "Delivery",
+   "team": "Delivery",
+   "employmentType": "Contract",
+   "location": "Remote",
+   "secondaryLocations": [],
+   "publishedAt": "2026-12-10T15:00:00.000+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "jobUrl": "https://jobs.ashbyhq.com/example-team/a-2",
+   "applyUrl": "https://jobs.ashbyhq.com/example-team/a-2/application",
+   "descriptionPlain": "Section 508 audits with the Trusted Tester process. Experience testing AI chat assistants is a plus.",
+   "descriptionHtml": "<p>Section 508 audits with the Trusted Tester process. Experience testing AI chat assistants is a plus.</p>"
+  },
+  {
+   "id": "a-3",
+   "title": "Hidden Accessibility Role",
+   "department": "Delivery",
+   "team": "Delivery",
+   "employmentType": "FullTime",
+   "location": "Remote",
+   "secondaryLocations": [],
+   "publishedAt": "2026-12-10T15:00:00.000+00:00",
+   "isListed": false,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "jobUrl": "https://jobs.ashbyhq.com/example-team/a-3",
+   "applyUrl": "https://jobs.ashbyhq.com/example-team/a-3/application",
+   "descriptionPlain": "Section 508 audits.",
+   "descriptionHtml": "<p>Section 508 audits.</p>"
+  },
+  {
+   "id": "a-4",
+   "title": "Accessibility Specialist",
+   "department": "Delivery",
+   "team": "Delivery",
+   "employmentType": "FullTime",
+   "location": "Denver, CO",
+   "secondaryLocations": [],
+   "publishedAt": "2026-12-10T15:00:00.000+00:00",
+   "isListed": true,
+   "isRemote": false,
+   "workplaceType": "OnSite",
+   "jobUrl": "https://jobs.ashbyhq.com/example-team/a-4",
+   "applyUrl": "https://jobs.ashbyhq.com/example-team/a-4/application",
+   "descriptionPlain": "Section 508 and WCAG audits in the office.",
+   "descriptionHtml": "<p>Section 508 and WCAG audits in the office.</p>"
+  }
+ ]
+}

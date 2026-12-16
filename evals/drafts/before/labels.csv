@@ -1,0 +1,13 @@
+id,track,video,subject,verdict,note,score,rated_by
+direct-1,Direct,yes,A quick accessibility note on the City of Harlow Springs homepage,send_as_is,"One clear issue, video, compliance date, offer, question. Third paragraph dense (known).",9,"AI reviewer, confirmed by Art"
+direct-2,Direct,no,A quick accessibility note on the Bracken County website,small_edit,Two issues make it long; one is enough.,7,"AI reviewer, confirmed by Art"
+direct-3,Direct,yes,A quick accessibility note on the Fairmont Valley School District website,send_as_is,Same structure; clear form-label issue.,9,"AI reviewer, confirmed by Art"
+direct-4,Direct,no,A quick accessibility note on the Northgate Family Clinic website,small_edit,Long with two issues; HHS 504 date explained well.,7,"AI reviewer, confirmed by Art"
+partner-1,Partner,yes,Accessibility notes on a Bluefin Web Studio site,would_not_send,"Says ""your homepage""/""online payments page"" about the CLIENT site the agency built - wrong possessive; too long.",4,"AI reviewer, confirmed by Art"
+partner-2,Partner,no,Accessibility notes on Northgate Family Clinic for Copperline Digital,small_edit,"Correctly says ""a site you built""; too long.",7,"AI reviewer, confirmed by Art"
+partner-3,Partner,no,"Accessibility notes on Bracken County site, Granite & Pine Creative",would_not_send,"Says ""your homepage"" about the client site; awkward subject line; too long.",4,"AI reviewer, confirmed by Art"
+partner-4,Partner,yes,Accessibility notes for Lumen Street Agency,would_not_send,"Says ""your enrollment page""/""your homepage"" about the client site; subject does not name the site; too long.",4,"AI reviewer, confirmed by Art"
+hire-1,Hire-1099,no,1099 accessibility testing support for Meridian Access Partners,small_edit,"Claims NVDA, which Art does not use (Mac: VoiceOver; work: JAWS). Remove NVDA. Otherwise short and clear.",6,"AI reviewer, confirmed by Art"
+hire-2,Hire-1099,no,1099 accessibility tester for Clearpath 508 Services,small_edit,"Claims NVDA, which Art does not use (Mac: VoiceOver; work: JAWS). Remove NVDA. Otherwise short and clear.",6,"AI reviewer, confirmed by Art"
+hire-3,Hire-1099,no,1099 accessibility testing support for Northstar Inclusive Design,small_edit,"Claims NVDA, which Art does not use (Mac: VoiceOver; work: JAWS). Remove NVDA. Otherwise short and clear.",6,"AI reviewer, confirmed by Art"
+hire-4,Hire-1099,no,1099 accessibility tester for Keystone Federal Accessibility,small_edit,"Claims NVDA, which Art does not use (Mac: VoiceOver; work: JAWS). Remove NVDA. Otherwise short and clear.",6,"AI reviewer, confirmed by Art"

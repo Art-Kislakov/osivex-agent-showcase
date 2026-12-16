@@ -1,0 +1,13 @@
+id,track,video,subject,verdict,note,score,rated_by
+direct-1,Direct,yes,A quick accessibility note on the City of Harlow Springs homepage,send_as_is,"One finding, video, date in its own paragraph, qualification + sample + soft offer. 98 words.",9,"AI reviewer, confirmed by Art"
+direct-2,Direct,no,A quick accessibility note on the Bracken County website,send_as_is,Clear key-page finding; ADA date for under-50k. 'the same check' is slightly vague but reads fine.,8,"AI reviewer, confirmed by Art"
+direct-3,Direct,yes,A quick accessibility note on the Fairmont Valley School District website,small_edit,"111 words, one over the limit: drop 'and must guess'. Otherwise clean.",8,"AI reviewer, confirmed by Art"
+direct-4,Direct,no,A quick accessibility note on the Northgate Family Clinic website,send_as_is,Clinic with 15+ employees: HHS date used correctly. Clear form-label finding.,9,"AI reviewer, confirmed by Art"
+partner-1,Partner,yes,"Accessibility note on the City of Harlow Springs site, for Bluefin Web Studio",send_as_is,"Names 'the City of Harlow Springs site you built', no 'your homepage'. Short. Finding does not say what it means for the user; acceptable.",8,"AI reviewer, confirmed by Art"
+partner-2,Partner,no,"Accessibility note on the Northgate Family Clinic site, for Copperline Digital",small_edit,116 words: cut the 'public-sector and healthcare' sentence. Possessive is right.,7,"AI reviewer, confirmed by Art"
+partner-3,Partner,no,"Accessibility note on the Bracken County site, for Granite & Pine Creative",small_edit,'I see this often' right after the qualification is awkward and repeats 'common and easy to miss'; drop it.,7,"AI reviewer, confirmed by Art"
+partner-4,Partner,yes,"Accessibility note on the Fairmont Valley School District site, for Lumen Street Agency",send_as_is,"Client site named, one finding, video, offer on that site. Good.",8,"AI reviewer, confirmed by Art"
+hire-1,Hire-1099,no,1099 accessibility tester for Meridian Access Partners,send_as_is,"Tools JAWS, VoiceOver, ANDI only; WCAG 2.1 AA without criterion numbers. Short and clear.",8,"AI reviewer, confirmed by Art"
+hire-2,Hire-1099,no,1099 accessibility tester for Clearpath 508 Services,send_as_is,"Same structure as hire-1, fine for a different recipient.",8,"AI reviewer, confirmed by Art"
+hire-3,Hire-1099,no,1099 accessibility tester for Northstar Inclusive Design,send_as_is,"Same structure as hire-1, fine for a different recipient.",8,"AI reviewer, confirmed by Art"
+hire-4,Hire-1099,no,1099 accessibility tester for Keystone Federal Accessibility,send_as_is,'more projects than capacity' slightly stiff; acceptable.,8,"AI reviewer, confirmed by Art"

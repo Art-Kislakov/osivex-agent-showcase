@@ -1,0 +1,8 @@
+﻿Health Center Name,Health Center Organization City,Site Name,Site City,Site State Abbreviation,Site Web Address,Site Status Description,State and County Federal Information Processing Standard Code
+"SUNCOAST CARE, INC.",Lake Worth,Main,Lake Worth,FL,www.suncoastcare.example,Active,12099
+"SUNCOAST CARE, INC.",Lake Worth,North,Jupiter,FL,WWW.SUNCOASTCARE.EXAMPLE/sites/north.cfm?id=4,Active,12099
+"SUNCOAST CARE, INC.",Lake Worth,School,Lake Worth,FL,unkn,Active,12099
+"SUNCOAST CARE, INC.",Lake Worth,DOH,Belle Glade,FL,http://palmbeach.floridahealth.gov/,Active,12099
+"SUNCOAST CARE, INC.",Lake Worth,Closed,Lake Worth,FL,www.suncoastcare.example,Inactive,12099
+COMMUNITY HEALTH CENTERS INC,Orlando,Main,Orlando,FL,,Active,12095
+"PEACH HEALTH, INC.",Atlanta,Main,Atlanta,GA,www.peach.example,Active,13121

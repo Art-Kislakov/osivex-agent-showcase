@@ -1,0 +1,7 @@
+playwright>=1.48
+anthropic>=0.40
+pytest>=8
+gspread>=6.1
+google-auth>=2.30
+google-auth-oauthlib>=1.2
+requests>=2.31

@@ -1,0 +1,118 @@
+# Example profile for the job finder (osivex/job_fit.py and osivex/job_reason.py).
+#
+# FAKE DATA: a fictional "Sample Tester", so the job finder and its tests run in this
+# copy. The real profile lives in config/profile.toml (git-ignored); when that file
+# exists it is used instead of this one. Facts are professional only: no contact
+# details, no employer or agency names. The model that writes the short fit reason
+# sees these facts and the job text, nothing else; a reason that claims anything
+# outside the facts is dropped.
+#
+# Gaps, deliberately NOT in the facts: Postman, CI/CD tools, Tosca.
+
+[profile]
+# Shown to the model as the whole truth about the candidate. One fact per line.
+facts = [
+  "Several years of manual QA: functional, regression and exploratory testing of web applications",
+  "DHS Trusted Tester for Web (certified)",
+  "Section 508 and WCAG 2.1 AA testing, including keyboard navigation",
+  "Screen readers and tools: JAWS, VoiceOver, ANDI",
+  "axe-core: automated accessibility testing",
+  "Active Public Trust clearance",
+  "Test automation: Python, Playwright, Selenium WebDriver, API testing",
+  "Tools: SQL, Git, GitHub, Jira",
+  "AI/LLM: LLM evaluation and hallucination testing",
+  "Location: Florida, or remote",
+]
+# The highest clearance the candidate holds. A job that requires more gets `clearance_penalty`.
+clearance = "Public Trust"
+# Locations that count as local (matched in the job location, case-insensitive).
+locations = ["Florida", ", FL", "FL ", "Miami", "Fort Lauderdale", "West Palm Beach",
+             "Boca Raton", "Orlando", "Tampa", "Jacksonville", "Tallahassee"]
+remote_ok = true
+
+# Skills: a job that mentions one (title or description) gets its weight once.
+# A match in the title adds `title_bonus` on top. Patterns are regular expressions,
+# case-insensitive.
+[[skills]]
+name = "DHS Trusted Tester"
+weight = 25
+patterns = ['trusted tester', '\bdhs\b.{0,30}\btest']
+
+[[skills]]
+name = "Section 508"
+weight = 25
+patterns = ['section\s*508', '\b508\b']
+
+[[skills]]
+name = "accessibility / WCAG"
+weight = 15
+patterns = ['accessib', '\ba11y\b', '\bwcag\b']
+
+[[skills]]
+name = "screen readers (JAWS, VoiceOver)"
+weight = 10
+patterns = ['\bjaws\b', 'voiceover', 'screen\s*readers?']
+
+[[skills]]
+name = "automated accessibility testing (axe-core)"
+weight = 5
+patterns = ['\baxe\b', 'automated accessibility']
+
+[[skills]]
+name = "ANDI"
+weight = 10
+patterns = ['\bandi\b']
+
+[[skills]]
+name = "manual QA"
+weight = 10
+# "Trusted Tester" is its own skill, so it does not count as a tester here too.
+patterns = ['manual (?:qa|test)', 'quality assurance', '\bqa\b', '(?<!trusted )\btester\b']
+
+[[skills]]
+name = "AI / LLM evaluation"
+weight = 10
+patterns = ['\b(?:ai|llm|genai|machine learning)\b.{0,40}\b(?:qa|test|evaluat)',
+            '\b(?:qa|test|evaluat)\w*.{0,40}\b(?:ai|llm|genai)\b', 'model evaluation',
+            'deepeval', '\bragas\b', 'hallucination']
+
+[[skills]]
+name = "test automation (Python, Playwright, Selenium, Appium, Cucumber)"
+weight = 10
+patterns = ['\bplaywright\b', '\bselenium\b', '\bappium\b', '\bcucumber\b', '\bbdd\b',
+            '\bpython\b', 'test automation', 'automated (?:test|qa)']
+
+[[skills]]
+name = "API testing / SQL"
+weight = 5
+patterns = ['\bapi\b.{0,20}\btest', '\bsql\b']
+
+[[skills]]
+name = "healthcare"
+weight = 5
+patterns = ['health\s*care', 'health\s*it\b', '\bclinical\b', '\behr\b']
+
+[scoring]
+title_bonus = 10
+remote_bonus = 15
+local_bonus = 15
+# On-site (or hybrid) outside Florida: the candidate would have to move.
+elsewhere_penalty = -30
+# The job requires a clearance above the candidate's (Secret, Top Secret).
+clearance_penalty = -40
+# Jobs below this score are not added.
+min_score = 25
+
+# Which jobs are worth scoring at all. A job is relevant when its title matches
+# `title` and not `not_title`, or when its description matches at least
+# `description_hits` different `description` patterns (so a generic EEO line about
+# "accessibility" is not enough).
+[relevance]
+title = ['accessib', '\ba11y\b', '\b508\b', '\bwcag\b', 'trusted tester', '\bqa\b',
+         'quality assurance', '\btest(?:er|ing)?\b', 'usability']
+not_title = ['account executive', '\bsales\b', 'marketing', 'recruit', 'resume drop',
+             'talent network', 'future opportunities', 'business development',
+             'capture (?:manager|engineer)', 'finance', 'legal counsel']
+description = ['section\s*508', 'trusted tester', '\bwcag\b', '\bjaws\b', 'voiceover',
+               'screen\s*readers?', '\bandi\b', 'assistive technolog']
+description_hits = 2

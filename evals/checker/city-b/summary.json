@@ -1,0 +1,18 @@
+{
+ "id": "city-b",
+ "pages": 3,
+ "axe_rows": 0,
+ "labelled": 0,
+ "rules": {},
+ "found_real_by_type": {},
+ "missed_by_type": {
+  "keyboard": 1,
+  "images": 1,
+  "links": 4,
+  "structure": 2
+ },
+ "missed_how_found": {
+  "keyboard + screen reader": 1,
+  "ANDI": 7
+ }
+}

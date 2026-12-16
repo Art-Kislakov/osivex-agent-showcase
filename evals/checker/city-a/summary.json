@@ -1,0 +1,34 @@
+{
+ "id": "city-a",
+ "pages": 3,
+ "axe_rows": 7,
+ "labelled": 7,
+ "rules": {
+  "color-contrast": {
+   "yes": 3
+  },
+  "definition-list": {
+   "unsure": 1
+  },
+  "dlitem": {
+   "unsure": 1
+  },
+  "list": {
+   "unsure": 2
+  }
+ },
+ "found_real_by_type": {
+  "contrast": 3
+ },
+ "missed_by_type": {
+  "keyboard": 1,
+  "structure": 1,
+  "images": 1,
+  "other": 1
+ },
+ "missed_how_found": {
+  "keyboard": 1,
+  "ANDI": 2,
+  "screen reader": 1
+ }
+}

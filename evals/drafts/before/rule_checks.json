@@ -1,0 +1,37 @@
+{
+ "note": "Rule checks as they were when these drafts were generated (commit 8338f88).",
+ "problems": {
+  "direct-1": [],
+  "direct-2": [
+   "Body has 122 words (target 70-110)"
+  ],
+  "direct-3": [],
+  "direct-4": [
+   "Body has 130 words (target 70-110)"
+  ],
+  "partner-1": [
+   "Body has 153 words (target 70-110)"
+  ],
+  "partner-2": [
+   "Body has 143 words (target 70-110)"
+  ],
+  "partner-3": [
+   "Body has 142 words (target 70-110)"
+  ],
+  "partner-4": [
+   "Body has 137 words (target 70-110)"
+  ],
+  "hire-1": [
+   "WCAG number in the body (keep them only in the VERIFY checklist)"
+  ],
+  "hire-2": [
+   "WCAG number in the body (keep them only in the VERIFY checklist)"
+  ],
+  "hire-3": [
+   "WCAG number in the body (keep them only in the VERIFY checklist)"
+  ],
+  "hire-4": [
+   "WCAG number in the body (keep them only in the VERIFY checklist)"
+  ]
+ }
+}
